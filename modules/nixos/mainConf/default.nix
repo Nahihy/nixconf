@@ -1,0 +1,7 @@
+{
+
+
+  mainConf = import ./configuration.nix;
+
+
+}

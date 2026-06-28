@@ -1,0 +1,5 @@
+{
+
+  alacritty = import ./alacritty.nix;
+
+}

@@ -1,0 +1,7 @@
+{
+
+  gnome = import ./gnome.nix;
+
+
+
+}

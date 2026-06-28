@@ -1,0 +1,7 @@
+{
+
+
+  homePkgs = import ./homePkgs.nix;
+
+
+}

@@ -1,0 +1,7 @@
+{
+
+
+  vivaldi = import ./vivaldi.nix;
+
+
+}

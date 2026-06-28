@@ -1,0 +1,7 @@
+{
+
+
+  pointerTheme = import ./pointerTheme.nix;
+
+
+}

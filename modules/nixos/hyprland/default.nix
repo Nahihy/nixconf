@@ -1,0 +1,7 @@
+{
+
+
+  hyprland = import ./hyprland.nix;
+
+
+}

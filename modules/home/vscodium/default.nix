@@ -1,0 +1,5 @@
+{
+
+  vscodium = import ./vscodium.nix;
+
+}

@@ -1,0 +1,7 @@
+{
+
+
+  zsh = import ./zsh.nix;
+
+
+}

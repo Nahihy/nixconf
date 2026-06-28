@@ -1,0 +1,6 @@
+{
+
+  niri = import ./niri.nix;
+
+
+}
